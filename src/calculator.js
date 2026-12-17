@@ -17,11 +17,16 @@ export function divide(a, b) {
   return a / b
 }
 
+export function power(a, b) {
+  return a ** b
+}
+
 const operations = {
   add,
   subtract,
   multiply,
   divide,
+  power,
 }
 
 export function calculate(op, a, b) {

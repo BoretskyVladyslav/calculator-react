@@ -51,6 +51,7 @@ function Calculator() {
           <option value="subtract">subtract</option>
           <option value="multiply">multiply</option>
           <option value="divide">divide</option>
+          <option value="power">^ піднести до степеня</option>
         </select>
       </label>
       <label>
