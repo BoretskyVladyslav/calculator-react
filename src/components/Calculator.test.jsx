@@ -57,4 +57,16 @@ describe('Calculator', () => {
 
     expect(screen.getByRole('alert')).toHaveTextContent('Введіть обидва числа')
   })
+
+  it('підносить до степеня', async () => {
+    const user = userEvent.setup()
+    render(<Calculator />)
+
+    await user.type(screen.getByLabelText('Перше число'), '2')
+    await user.selectOptions(screen.getByRole('combobox', { name: 'Операція' }), 'power')
+    await user.type(screen.getByLabelText('Друге число'), '3')
+    await user.click(screen.getByRole('button', { name: 'Обчислити' }))
+
+    expect(screen.getByRole('status')).toHaveTextContent('Результат: 8')
+  })
 })
